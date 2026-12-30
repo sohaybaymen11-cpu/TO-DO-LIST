@@ -1,0 +1,37 @@
+{
+  "name": "tkinter-studio",
+  "displayName": "Tkinter Studio",
+  "description": "A visual drag-and-drop Tkinter UI designer for Visual Studio Code.",
+  "version": "0.1.0",
+  "publisher": "oai-tools",
+  "license": "SEE LICENSE IN LICENSE",
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Visualization",
+    "Other"
+  ],
+  "activationEvents": [
+    "onCommand:tkinterStudio.openDesigner"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "tkinterStudio.openDesigner",
+        "title": "Tkinter Studio: Open Designer",
+        "category": "Tkinter Studio"
+      }
+    ],
+    "menus": {
+      "editor/title": [
+        {
+          "command": "tkinterStudio.openDesigner",
+          "when": "resourceExtname == .py",
+          "group": "navigation"
+        }
+      ]
+    }
+  }
+}
